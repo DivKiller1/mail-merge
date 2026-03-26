@@ -1,0 +1,11 @@
+pandas
+openpyxl
+reportlab
+python-docx
+Flask
+Flask-CORS
+moviepy
+pdf2docx
+img2pdf
+Pillow
+gunicorn

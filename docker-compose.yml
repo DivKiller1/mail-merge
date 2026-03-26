@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./uploads:/app/uploads
+      - ./outputs:/app/outputs
+      - ./app.py:/app/app.py
+      - ./mail_merge.py:/app/mail_merge.py
+      - ./static:/app/static
+      - ./utils:/app/utils
+      - ./templates:/app/templates
+      - ./data:/app/data
+    environment:
+      - FLASK_ENV=production
+    restart: always

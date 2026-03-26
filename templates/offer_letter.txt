@@ -1,0 +1,17 @@
+[TITLE]
+Dear {{Name}},
+
+[BODY]
+We are delighted to extend this formal offer for the role of {{Position}}
+at {{Company}}, effective from {{Date}}.
+
+Your application reference is {{ReferenceID}}.
+Please confirm your acceptance by replying to {{Email}}.
+
+We look forward to welcoming you to the team.
+
+Warm regards,
+The Talent Acquisition Team
+
+[FOOTER]
+{{Company}} · Private & Confidential · Generated {{_generated_at}}
